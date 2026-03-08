@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Sweta Hospital is a responsive informational hospital website for Korba, Chhattisgarh, focused on trust, phone calls, and directions."
+  >
+  <title>Sweta Hospital | Trusted Multi-Specialty Care in Korba</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!--
+    Sweta Hospital v1 Homepage
+    Design intent:
+    - Warm, community-trusted hospital tone
+    - Strong phone-call conversion
+    - Clean, white-first layout with restrained teal and saffron accents
+    - Mobile-first, simple informational website with no backend functionality
+  -->
+
+  <!-- Sticky navigation -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Sweta Hospital home">Sweta Hospital</a>
+
+      <div class="navbar__desktop">
+        <a href="#about">About</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn--primary btn--medium" href="tel:+919876543210">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6.62 10.79a15.06 15.06 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.11.37 2.29.56 3.48.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.19.19 2.37.56 3.48a1 1 0 0 1-.24 1.01l-2.2 2.3Z" fill="currentColor"/>
+          </svg>
+          <span>Call Now</span>
+        </a>
+      </div>
+
+      <a class="mobile-call" href="tel:+919876543210" aria-label="Call Sweta Hospital now">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M6.62 10.79a15.06 15.06 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.11.37 2.29.56 3.48.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.19.19 2.37.56 3.48a1 1 0 0 1-.24 1.01l-2.2 2.3Z" fill="currentColor"/>
+        </svg>
+      </a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero section">
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <p class="eyebrow">Korba, Chhattisgarh</p>
+          <h1><span class="hero__nowrap">Trusted Multi-Specialty</span> Hospital for Your Family</h1>
+          <p class="hero__lead">
+            Experienced doctors, modern facilities, and 24/7 emergency support.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--large" href="tel:+919876543210">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M6.62 10.79a15.06 15.06 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.11.37 2.29.56 3.48.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.3 21 3 13.7 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.19.19 2.37.56 3.48a1 1 0 0 1-.24 1.01l-2.2 2.3Z" fill="currentColor"/>
+              </svg>
+              <span>Call Now</span>
+            </a>
+            <a class="btn btn--secondary btn--large" href="https://maps.google.com/?q=Sweta+Hospital+Korba+Chhattisgarh" target="_blank" rel="noreferrer">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 22s7-6.19 7-12a7 7 0 1 0-14 0c0 5.81 7 12 7 12Zm0-9a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z" fill="currentColor"/>
+              </svg>
+              <span>Get Directions</span>
+            </a>
+          </div>
+
+          <div class="hero__support">
+            <p class="hero__microcopy">Available 24/7 for emergencies</p>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__visual-ring"></div>
+          <div class="hero__visual-chip hero__visual-chip--top">Modern facilities</div>
+          <div class="hero__visual-chip hero__visual-chip--bottom">Community-trusted care</div>
+          <div class="hero__visual-photo">
+            <img src="./Assest/Hero Banner Image.png" alt="" class="hero__doctor-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust indicators and facilities -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">About Sweta Hospital</p>
+          <h2>Community trust with a broader multi-specialty vision</h2>
+          <p>
+            Sweta Hospital has built local trust in Korba over the last few years, especially in women and child care.
+            This website positions the hospital as a dependable, approachable, and modern medical center for wider family health needs.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <h3>12+</h3>
+            <p>Specialties</p>
+          </article>
+          <article class="stat-card">
+            <h3>18+</h3>
+            <p>Experienced Doctors</p>
+          </article>
+          <article class="stat-card">
+            <h3>24×7</h3>
+            <p>Emergency Care</p>
+          </article>
+          <article class="stat-card">
+            <h3>2022</h3>
+            <p>Serving Korba Since</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="section" id="doctors">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Doctors</p>
+          <h2>Meet Our Medical Team</h2>
+          <p>
+            The doctor section is designed to feel professional and institutional. All doctors carry equal visual importance,
+            reinforcing the hospital more than any single individual.
+          </p>
+          <p class="section-note doctors-note">Swipe or hold to pause the doctor row</p>
+        </div>
+
+        <div class="doctors-marquee" data-doctor-marquee>
+          <div class="doctors-row doctors-row--forward">
+            <div class="doctors-track">
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--one" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Sweta Sharma</h3>
+                  <p class="doctor-card__specialty">Obstetrics & Gynecology</p>
+                  <p class="doctor-card__meta">MBBS, MS (OBG) • 10+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--two" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Nidhi Verma</h3>
+                  <p class="doctor-card__specialty">Pediatrics</p>
+                  <p class="doctor-card__meta">MBBS, MD (Pediatrics) • 9+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--three" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Rahul Singh</h3>
+                  <p class="doctor-card__specialty">General Medicine</p>
+                  <p class="doctor-card__meta">MBBS, MD (Medicine) • 12+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--four" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Prerna Das</h3>
+                  <p class="doctor-card__specialty">General Surgery</p>
+                  <p class="doctor-card__meta">MBBS, MS (Surgery) • 11+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--five" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Aman Gupta</h3>
+                  <p class="doctor-card__specialty">Orthopedics</p>
+                  <p class="doctor-card__meta">MBBS, MS (Ortho) • 8+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--six" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Ritu Mishra</h3>
+                  <p class="doctor-card__specialty">Neonatal Support</p>
+                  <p class="doctor-card__meta">MBBS, DCH • 7+ yrs</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="doctors-track" aria-hidden="true">
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--one" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Sweta Sharma</h3>
+                  <p class="doctor-card__specialty">Obstetrics & Gynecology</p>
+                  <p class="doctor-card__meta">MBBS, MS (OBG) • 10+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--two" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Nidhi Verma</h3>
+                  <p class="doctor-card__specialty">Pediatrics</p>
+                  <p class="doctor-card__meta">MBBS, MD (Pediatrics) • 9+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--three" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Rahul Singh</h3>
+                  <p class="doctor-card__specialty">General Medicine</p>
+                  <p class="doctor-card__meta">MBBS, MD (Medicine) • 12+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--four" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Prerna Das</h3>
+                  <p class="doctor-card__specialty">General Surgery</p>
+                  <p class="doctor-card__meta">MBBS, MS (Surgery) • 11+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--five" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Aman Gupta</h3>
+                  <p class="doctor-card__specialty">Orthopedics</p>
+                  <p class="doctor-card__meta">MBBS, MS (Ortho) • 8+ yrs</p>
+                </div>
+              </article>
+
+              <article class="doctor-card doctor-card--rail">
+                <figure class="doctor-card__media doctor-card__media--six" aria-hidden="true"></figure>
+                <div class="doctor-card__body doctor-card__body--desktop">
+                  <h3>Dr. Ritu Mishra</h3>
+                  <p class="doctor-card__specialty">Neonatal Support</p>
+                  <p class="doctor-card__meta">MBBS, DCH • 7+ yrs</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="doctors-grid doctors-grid--desktop">
+          <article class="doctor-card doctor-card--desktop">
+            <figure class="doctor-card__media doctor-card__media--one" aria-hidden="true"></figure>
+            <div class="doctor-card__body doctor-card__body--desktop">
+              <h3>Dr. Sweta Sharma</h3>
+              <p class="doctor-card__specialty">Obstetrics & Gynecology</p>
+              <p class="doctor-card__meta">MBBS, MS (OBG) • 10+ yrs</p>
+            </div>
+          </article>
+
+          <article class="doctor-card doctor-card--desktop">
+            <figure class="doctor-card__media doctor-card__media--two" aria-hidden="true"></figure>
+            <div class="doctor-card__body doctor-card__body--desktop">
+              <h3>Dr. Nidhi Verma</h3>
+              <p class="doctor-card__specialty">Pediatrics</p>
+              <p class="doctor-card__meta">MBBS, MD (Pediatrics) • 9+ yrs</p>
+            </div>
+          </article>
+
+          <article class="doctor-card doctor-card--desktop">
+            <figure class="doctor-card__media doctor-card__media--three" aria-hidden="true"></figure>
+            <div class="doctor-card__body doctor-card__body--desktop">
+              <h3>Dr. Rahul Singh</h3>
+              <p class="doctor-card__specialty">General Medicine</p>
+              <p class="doctor-card__meta">MBBS, MD (Medicine) • 12+ yrs</p>
+            </div>
+          </article>
+
+          <article class="doctor-card doctor-card--desktop">
+            <figure class="doctor-card__media doctor-card__media--four" aria-hidden="true"></figure>
+            <div class="doctor-card__body doctor-card__body--desktop">
+              <h3>Dr. Prerna Das</h3>
+              <p class="doctor-card__specialty">General Surgery</p>
+              <p class="doctor-card__meta">MBBS, MS (Surgery) • 11+ yrs</p>
+            </div>
+          </article>
+
+          <article class="doctor-card doctor-card--desktop">
+            <figure class="doctor-card__media doctor-card__media--five" aria-hidden="true"></figure>
+            <div class="doctor-card__body doctor-card__body--desktop">
+              <h3>Dr. Aman Gupta</h3>
+              <p class="doctor-card__specialty">Orthopedics</p>
+              <p class="doctor-card__meta">MBBS, MS (Ortho) • 8+ yrs</p>
+            </div>
+          </article>
+
+          <article class="doctor-card doctor-card--desktop">
+            <figure class="doctor-card__media doctor-card__media--six" aria-hidden="true"></figure>
+            <div class="doctor-card__body doctor-card__body--desktop">
+              <h3>Dr. Ritu Mishra</h3>
+              <p class="doctor-card__specialty">Neonatal Support</p>
+              <p class="doctor-card__meta">MBBS, DCH • 7+ yrs</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specialties -->
+    <section class="section section--tinted" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Services</p>
+          <h2>Specialties & Departments</h2>
+          <p>
+            The specialties section uses a controlled bento layout. Women and child-focused care anchor the grid,
+            while the rest of the specialties support the hospital’s broader multi-specialty positioning.
+          </p>
+        </div>
+
+        <div class="specialties-grid">
+          <article class="specialty-card specialty-card--featured specialty-card--women">
+            <span class="specialty-card__icon specialty-card__icon--image">
+              <img src="./Assest/Obstetrics &amp; Gynecology.png" alt="" class="specialty-card__icon-image">
+            </span>
+            <h3>Obstetrics & Gynecology</h3>
+            <p>Trusted women’s health, pregnancy, and routine gynecology support.</p>
+          </article>
+
+          <article class="specialty-card specialty-card--featured specialty-card--child">
+            <span class="specialty-card__icon specialty-card__icon--image">
+              <img src="./Assest/Pediatrics.png" alt="" class="specialty-card__icon-image">
+            </span>
+            <h3>Pediatrics & Newborn Care</h3>
+            <p>Supportive care for infants, children, and newborn families.</p>
+          </article>
+
+          <article class="specialty-card">
+            <span class="specialty-card__icon specialty-card__icon--image">
+              <img src="./Assest/drug.png" alt="" class="specialty-card__icon-image">
+            </span>
+            <h3>General Medicine</h3>
+            <p>First-contact diagnosis and coordinated medical care.</p>
+          </article>
+
+          <article class="specialty-card">
+            <span class="specialty-card__icon specialty-card__icon--image">
+              <img src="./Assest/orthopedics.png" alt="" class="specialty-card__icon-image">
+            </span>
+            <h3>Orthopedics</h3>
+            <p>Bones, joints, injuries, and recovery support.</p>
+          </article>
+
+          <article class="specialty-card">
+            <span class="specialty-card__icon specialty-card__icon--image">
+              <img src="./Assest/surgery.png" alt="" class="specialty-card__icon-image">
+            </span>
+            <h3>General Surgery</h3>
+            <p>Surgical consultation and treatment guidance.</p>
+          </article>
+
+          <article class="specialty-card">
+            <span class="specialty-card__icon specialty-card__icon--image">
+              <img src="./Assest/diagnostic.png" alt="" class="specialty-card__icon-image">
+            </span>
+            <h3>Diagnostics & Emergency</h3>
+            <p>In-house testing with urgent care readiness.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements and news -->
+    <section class="section" id="news">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Achievements & News</p>
+          <h2>Updates From the Hospital</h2>
+          <p>
+            This section is image-led but static. It keeps the hospital looking active, visible, and community-connected without using sliders or carousels.
+          </p>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card news-card--featured">
+            <div class="news-card__media news-card__media--featured" aria-hidden="true">Featured medical achievement</div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Featured</span>
+              <h3>Expanded maternal and newborn care support in Korba</h3>
+              <p>
+                Placeholder content for a major clinical achievement or service milestone. Use this spot for a key hospital credibility update.
+              </p>
+            </div>
+          </article>
+
+          <article class="news-card news-card--community">
+            <div class="news-card__media news-card__media--community" aria-hidden="true">Community initiative</div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Community</span>
+              <h3>Free local awareness camp for women and child health</h3>
+              <p>Placeholder content for outreach, camps, or preventive care activities in the Korba community.</p>
+            </div>
+          </article>
+
+          <article class="news-card news-card--small">
+            <div class="news-card__media news-card__media--small" aria-hidden="true">Snapshot image</div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Snapshot</span>
+              <h3>New specialist joined the care team</h3>
+            </div>
+          </article>
+
+          <article class="news-card news-card--small">
+            <div class="news-card__media news-card__media--small" aria-hidden="true">Snapshot image</div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Snapshot</span>
+              <h3>Facility enhancement update</h3>
+            </div>
+          </article>
+
+          <article class="news-card news-card--small">
+            <div class="news-card__media news-card__media--small" aria-hidden="true">Snapshot image</div>
+            <div class="news-card__body">
+              <span class="news-card__tag">Snapshot</span>
+              <h3>Emergency readiness review completed</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section--tinted" id="testimonials">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Testimonials</p>
+          <h2>Patient Voices</h2>
+          <p>
+            The section mixes video-style testimonial placeholders with clean text testimonials. It stays warm and believable without becoming overly emotional.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card testimonial-card--video">
+            <div class="testimonial-card__thumb" aria-hidden="true">
+              <span>Video testimonial</span>
+              <button class="play-badge" type="button" aria-label="Play testimonial preview">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 6.5v11l9-5.5-9-5.5Z" fill="currentColor"/>
+                </svg>
+              </button>
+            </div>
+            <div class="testimonial-card__body">
+              <h3>“The doctors explained everything with patience.”</h3>
+              <p>Patient: Anita S.</p>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-card--text">
+            <div class="testimonial-card__body">
+              <h3>“Sweta Hospital feels approachable and dependable.”</h3>
+              <p>
+                The staff were polite, the process was smooth, and the hospital was easy to reach when our family needed help.
+              </p>
+              <p class="testimonial-card__name">Patient: Meera T.</p>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-card--video">
+            <div class="testimonial-card__thumb" aria-hidden="true">
+              <span>Video testimonial</span>
+              <button class="play-badge" type="button" aria-label="Play testimonial preview">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M8 6.5v11l9-5.5-9-5.5Z" fill="currentColor"/>
+                </svg>
+              </button>
+            </div>
+            <div class="testimonial-card__body">
+              <h3>“We felt supported from admission to discharge.”</h3>
+              <p>Patient: Rakesh P.</p>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-card--text">
+            <div class="testimonial-card__body">
+              <h3>“A clean hospital with reassuring doctors.”</h3>
+              <p>
+                The experience felt professional without being intimidating, which matters a lot for a local family hospital.
+              </p>
+              <p class="testimonial-card__name">Patient: Sandeep K.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3>Sweta Hospital</h3>
+        <p>
+          Informational hospital website focused on trust, phone-call conversion, and easy location access for patients in Korba.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#news">News</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li>Main Road Area, Korba, Chhattisgarh</li>
+          <li><a href="https://maps.google.com/?q=Sweta+Hospital+Korba+Chhattisgarh" target="_blank" rel="noreferrer">Open Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
