@@ -281,7 +281,7 @@ ul {
 
 @media (max-width: 767px) {
   .hero.section {
-    padding-top: calc(var(--space-16) + var(--header-height) - 16px);
+    padding-top: calc(var(--header-height) - 20px);
   }
 }
 
